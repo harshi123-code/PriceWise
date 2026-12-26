@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="36" y1="17" x2="551" y2="281" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF6FF"/>
+      <stop offset="1" stop-color="#DDEBFA"/>
+    </linearGradient>
+    <linearGradient id="display" x1="193" y1="81" x2="403" y2="219" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#344F86"/>
+      <stop offset="1" stop-color="#192B4C"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="572" height="272" rx="26" fill="url(#bg)"/>
+  <circle cx="118" cy="84" r="31" fill="#fff" fill-opacity=".58"/>
+  <circle cx="486" cy="218" r="49" fill="#B9CEF0" fill-opacity=".48"/>
+  <ellipse cx="301" cy="250" rx="165" ry="13" fill="#A0B7D5" fill-opacity=".4"/>
+  <rect x="170" y="55" width="260" height="168" rx="14" fill="#273A5B"/>
+  <rect x="179" y="64" width="242" height="149" rx="8" fill="url(#display)"/>
+  <path d="M179 175c41-62 80-68 123-27 39 37 74 34 119-13v78H179v-38Z" fill="#78AEF1" fill-opacity=".72"/>
+  <path d="M179 194c55-28 92-26 140 4 41 25 70 17 102-7v22H179v-19Z" fill="#C5E6FC" fill-opacity=".84"/>
+  <circle cx="300" cy="60" r="2" fill="#7D8DAB"/>
+  <path d="M142 224h316l35 25c4 3 2 9-4 9H112c-6 0-8-6-4-9l34-25Z" fill="#A9B8CD"/>
+  <path d="M142 224h316l16 12H126l16-12Z" fill="#D9E1EC"/>
+  <rect x="267" y="228" width="67" height="5" rx="2.5" fill="#98A8BD"/>
+</svg>

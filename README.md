@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PriceWise AI
 
 PriceWise AI is a React dashboard backed by FastAPI and the project's existing machine-learning models and CSV datasets. Dataset prices, reviews, and availability are synthetic samples for demonstration; they are not live retailer data.
@@ -72,3 +73,21 @@ python .\download_shopify.py
 ```
 
 The script writes product metadata to `dataset/products.csv` and local images to `dataset/shopify_images/`. The source has no prices or live retailer offers. To preserve the existing price-comparison and ML features, the original synthetic catalog is saved as `dataset/synthetic_products.csv` and remains the catalog used by those features. If `products.csv` already contains a different catalog, the script preserves it as `dataset/target_products_backup.csv` before replacing it. For a smaller import, use `python .\download_shopify.py --limit 100`.
+=======
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the Oxlint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+>>>>>>> 13ce975323277440e56a704d48e8ed7ae41ee79f
