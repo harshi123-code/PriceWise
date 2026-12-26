@@ -1,0 +1,101 @@
+product_id,product_name,brand,category,model_variant,base_price_inr,condition,data_source
+P001,Samsung Sample Model 001 5G 128GB,Samsung,Smartphones,5G 128GB,41200,New,SYNTHETIC_SAMPLE
+P002,HP Sample Model 002 i5 16GB RAM 512GB SSD,HP,Laptops,i5 16GB RAM 512GB SSD,144000,New,SYNTHETIC_SAMPLE
+P003,Sony Sample Model 003 Wireless ANC Headphones,Sony,Audio Devices,Wireless ANC Headphones,18500,New,SYNTHETIC_SAMPLE
+P004,Apple Sample Model 004 Fitness Watch,Apple,Smart Wearables,Fitness Watch,24500,New,SYNTHETIC_SAMPLE
+P005,Philips Sample Model 005 Air Fryer 5L,Philips,Home Appliances,Air Fryer 5L,9100,New,SYNTHETIC_SAMPLE
+P006,Apple Sample Model 006 5G 256GB,Apple,Smartphones,5G 256GB,24100,New,SYNTHETIC_SAMPLE
+P007,Dell Sample Model 007 Ryzen 5 16GB RAM 512GB SSD,Dell,Laptops,Ryzen 5 16GB RAM 512GB SSD,36900,New,SYNTHETIC_SAMPLE
+P008,JBL Sample Model 008 Bluetooth Earbuds,JBL,Audio Devices,Bluetooth Earbuds,21700,New,SYNTHETIC_SAMPLE
+P009,Samsung Sample Model 009 Smart Watch GPS,Samsung,Smart Wearables,Smart Watch GPS,24600,New,SYNTHETIC_SAMPLE
+P010,LG Sample Model 010 Mixer Grinder 750W,LG,Home Appliances,Mixer Grinder 750W,32500,New,SYNTHETIC_SAMPLE
+P011,OnePlus Sample Model 011 Pro 256GB,OnePlus,Smartphones,Pro 256GB,13600,New,SYNTHETIC_SAMPLE
+P012,Lenovo Sample Model 012 i7 16GB RAM 1TB SSD,Lenovo,Laptops,i7 16GB RAM 1TB SSD,146300,New,SYNTHETIC_SAMPLE
+P013,boAt Sample Model 013 Wireless Speaker,boAt,Audio Devices,Wireless Speaker,20900,New,SYNTHETIC_SAMPLE
+P014,Noise Sample Model 014 AMOLED Smart Band,Noise,Smart Wearables,AMOLED Smart Band,9600,New,SYNTHETIC_SAMPLE
+P015,Samsung Sample Model 015 Smart Air Purifier,Samsung,Home Appliances,Smart Air Purifier,10200,New,SYNTHETIC_SAMPLE
+P016,Xiaomi Sample Model 016 Plus 128GB,Xiaomi,Smartphones,Plus 128GB,26300,New,SYNTHETIC_SAMPLE
+P017,Acer Sample Model 017 i3 8GB RAM 512GB SSD,Acer,Laptops,i3 8GB RAM 512GB SSD,66500,New,SYNTHETIC_SAMPLE
+P018,Noise Sample Model 018 Over-Ear Headphones,Noise,Audio Devices,Over-Ear Headphones,13500,New,SYNTHETIC_SAMPLE
+P019,boAt Sample Model 019 Bluetooth Smart Watch,boAt,Smart Wearables,Bluetooth Smart Watch,18100,New,SYNTHETIC_SAMPLE
+P020,Whirlpool Sample Model 020 Induction Cooktop,Whirlpool,Home Appliances,Induction Cooktop,14800,New,SYNTHETIC_SAMPLE
+P021,Motorola Sample Model 021 5G 8GB RAM,Motorola,Smartphones,5G 8GB RAM,59700,New,SYNTHETIC_SAMPLE
+P022,ASUS Sample Model 022 i5 16GB RAM 512GB SSD,ASUS,Laptops,i5 16GB RAM 512GB SSD,46700,New,SYNTHETIC_SAMPLE
+P023,Sennheiser Sample Model 023 Wireless ANC Headphones,Sennheiser,Audio Devices,Wireless ANC Headphones,8000,New,SYNTHETIC_SAMPLE
+P024,Amazfit Sample Model 024 Fitness Watch,Amazfit,Smart Wearables,Fitness Watch,15600,New,SYNTHETIC_SAMPLE
+P025,Prestige Sample Model 025 Air Fryer 5L,Prestige,Home Appliances,Air Fryer 5L,21800,New,SYNTHETIC_SAMPLE
+P026,Realme Sample Model 026 5G 128GB,Realme,Smartphones,5G 128GB,73200,New,SYNTHETIC_SAMPLE
+P027,Apple Sample Model 027 Ryzen 5 16GB RAM 512GB SSD,Apple,Laptops,Ryzen 5 16GB RAM 512GB SSD,53900,New,SYNTHETIC_SAMPLE
+P028,Bose Sample Model 028 Bluetooth Earbuds,Bose,Audio Devices,Bluetooth Earbuds,13300,New,SYNTHETIC_SAMPLE
+P029,Fitbit Sample Model 029 Smart Watch GPS,Fitbit,Smart Wearables,Smart Watch GPS,24300,New,SYNTHETIC_SAMPLE
+P030,Havells Sample Model 030 Mixer Grinder 750W,Havells,Home Appliances,Mixer Grinder 750W,4400,New,SYNTHETIC_SAMPLE
+P031,Vivo Sample Model 031 5G 256GB,Vivo,Smartphones,5G 256GB,59300,New,SYNTHETIC_SAMPLE
+P032,HP Sample Model 032 i7 16GB RAM 1TB SSD,HP,Laptops,i7 16GB RAM 1TB SSD,50400,New,SYNTHETIC_SAMPLE
+P033,Sony Sample Model 033 Wireless Speaker,Sony,Audio Devices,Wireless Speaker,2500,New,SYNTHETIC_SAMPLE
+P034,Apple Sample Model 034 AMOLED Smart Band,Apple,Smart Wearables,AMOLED Smart Band,38000,New,SYNTHETIC_SAMPLE
+P035,Philips Sample Model 035 Smart Air Purifier,Philips,Home Appliances,Smart Air Purifier,43500,New,SYNTHETIC_SAMPLE
+P036,Oppo Sample Model 036 Pro 256GB,Oppo,Smartphones,Pro 256GB,75000,New,SYNTHETIC_SAMPLE
+P037,Dell Sample Model 037 i3 8GB RAM 512GB SSD,Dell,Laptops,i3 8GB RAM 512GB SSD,66500,New,SYNTHETIC_SAMPLE
+P038,JBL Sample Model 038 Over-Ear Headphones,JBL,Audio Devices,Over-Ear Headphones,3300,New,SYNTHETIC_SAMPLE
+P039,Samsung Sample Model 039 Bluetooth Smart Watch,Samsung,Smart Wearables,Bluetooth Smart Watch,27800,New,SYNTHETIC_SAMPLE
+P040,LG Sample Model 040 Induction Cooktop,LG,Home Appliances,Induction Cooktop,21200,New,SYNTHETIC_SAMPLE
+P041,Samsung Sample Model 041 Plus 128GB,Samsung,Smartphones,Plus 128GB,21500,New,SYNTHETIC_SAMPLE
+P042,Lenovo Sample Model 042 i5 16GB RAM 512GB SSD,Lenovo,Laptops,i5 16GB RAM 512GB SSD,89400,New,SYNTHETIC_SAMPLE
+P043,boAt Sample Model 043 Wireless ANC Headphones,boAt,Audio Devices,Wireless ANC Headphones,1800,New,SYNTHETIC_SAMPLE
+P044,Noise Sample Model 044 Fitness Watch,Noise,Smart Wearables,Fitness Watch,36500,New,SYNTHETIC_SAMPLE
+P045,Samsung Sample Model 045 Air Fryer 5L,Samsung,Home Appliances,Air Fryer 5L,13400,New,SYNTHETIC_SAMPLE
+P046,Apple Sample Model 046 5G 8GB RAM,Apple,Smartphones,5G 8GB RAM,63600,New,SYNTHETIC_SAMPLE
+P047,Acer Sample Model 047 Ryzen 5 16GB RAM 512GB SSD,Acer,Laptops,Ryzen 5 16GB RAM 512GB SSD,67400,New,SYNTHETIC_SAMPLE
+P048,Noise Sample Model 048 Bluetooth Earbuds,Noise,Audio Devices,Bluetooth Earbuds,13400,New,SYNTHETIC_SAMPLE
+P049,boAt Sample Model 049 Smart Watch GPS,boAt,Smart Wearables,Smart Watch GPS,22500,New,SYNTHETIC_SAMPLE
+P050,Whirlpool Sample Model 050 Mixer Grinder 750W,Whirlpool,Home Appliances,Mixer Grinder 750W,10300,New,SYNTHETIC_SAMPLE
+P051,OnePlus Sample Model 051 5G 128GB,OnePlus,Smartphones,5G 128GB,87600,New,SYNTHETIC_SAMPLE
+P052,ASUS Sample Model 052 i7 16GB RAM 1TB SSD,ASUS,Laptops,i7 16GB RAM 1TB SSD,123000,New,SYNTHETIC_SAMPLE
+P053,Sennheiser Sample Model 053 Wireless Speaker,Sennheiser,Audio Devices,Wireless Speaker,23500,New,SYNTHETIC_SAMPLE
+P054,Amazfit Sample Model 054 AMOLED Smart Band,Amazfit,Smart Wearables,AMOLED Smart Band,35900,New,SYNTHETIC_SAMPLE
+P055,Prestige Sample Model 055 Smart Air Purifier,Prestige,Home Appliances,Smart Air Purifier,27900,New,SYNTHETIC_SAMPLE
+P056,Xiaomi Sample Model 056 5G 256GB,Xiaomi,Smartphones,5G 256GB,83900,New,SYNTHETIC_SAMPLE
+P057,Apple Sample Model 057 i3 8GB RAM 512GB SSD,Apple,Laptops,i3 8GB RAM 512GB SSD,40600,New,SYNTHETIC_SAMPLE
+P058,Bose Sample Model 058 Over-Ear Headphones,Bose,Audio Devices,Over-Ear Headphones,5700,New,SYNTHETIC_SAMPLE
+P059,Fitbit Sample Model 059 Bluetooth Smart Watch,Fitbit,Smart Wearables,Bluetooth Smart Watch,3200,New,SYNTHETIC_SAMPLE
+P060,Havells Sample Model 060 Induction Cooktop,Havells,Home Appliances,Induction Cooktop,16300,New,SYNTHETIC_SAMPLE
+P061,Motorola Sample Model 061 Pro 256GB,Motorola,Smartphones,Pro 256GB,42300,New,SYNTHETIC_SAMPLE
+P062,HP Sample Model 062 i5 16GB RAM 512GB SSD,HP,Laptops,i5 16GB RAM 512GB SSD,62500,New,SYNTHETIC_SAMPLE
+P063,Sony Sample Model 063 Wireless ANC Headphones,Sony,Audio Devices,Wireless ANC Headphones,20800,New,SYNTHETIC_SAMPLE
+P064,Apple Sample Model 064 Fitness Watch,Apple,Smart Wearables,Fitness Watch,15200,New,SYNTHETIC_SAMPLE
+P065,Philips Sample Model 065 Air Fryer 5L,Philips,Home Appliances,Air Fryer 5L,14400,New,SYNTHETIC_SAMPLE
+P066,Realme Sample Model 066 Plus 128GB,Realme,Smartphones,Plus 128GB,54300,New,SYNTHETIC_SAMPLE
+P067,Dell Sample Model 067 Ryzen 5 16GB RAM 512GB SSD,Dell,Laptops,Ryzen 5 16GB RAM 512GB SSD,46900,New,SYNTHETIC_SAMPLE
+P068,JBL Sample Model 068 Bluetooth Earbuds,JBL,Audio Devices,Bluetooth Earbuds,20200,New,SYNTHETIC_SAMPLE
+P069,Samsung Sample Model 069 Smart Watch GPS,Samsung,Smart Wearables,Smart Watch GPS,4300,New,SYNTHETIC_SAMPLE
+P070,LG Sample Model 070 Mixer Grinder 750W,LG,Home Appliances,Mixer Grinder 750W,44400,New,SYNTHETIC_SAMPLE
+P071,Vivo Sample Model 071 5G 8GB RAM,Vivo,Smartphones,5G 8GB RAM,72200,New,SYNTHETIC_SAMPLE
+P072,Lenovo Sample Model 072 i7 16GB RAM 1TB SSD,Lenovo,Laptops,i7 16GB RAM 1TB SSD,53800,New,SYNTHETIC_SAMPLE
+P073,boAt Sample Model 073 Wireless Speaker,boAt,Audio Devices,Wireless Speaker,1100,New,SYNTHETIC_SAMPLE
+P074,Noise Sample Model 074 AMOLED Smart Band,Noise,Smart Wearables,AMOLED Smart Band,32800,New,SYNTHETIC_SAMPLE
+P075,Samsung Sample Model 075 Smart Air Purifier,Samsung,Home Appliances,Smart Air Purifier,32500,New,SYNTHETIC_SAMPLE
+P076,Oppo Sample Model 076 5G 128GB,Oppo,Smartphones,5G 128GB,68800,New,SYNTHETIC_SAMPLE
+P077,Acer Sample Model 077 i3 8GB RAM 512GB SSD,Acer,Laptops,i3 8GB RAM 512GB SSD,122500,New,SYNTHETIC_SAMPLE
+P078,Noise Sample Model 078 Over-Ear Headphones,Noise,Audio Devices,Over-Ear Headphones,2700,New,SYNTHETIC_SAMPLE
+P079,boAt Sample Model 079 Bluetooth Smart Watch,boAt,Smart Wearables,Bluetooth Smart Watch,15300,New,SYNTHETIC_SAMPLE
+P080,Whirlpool Sample Model 080 Induction Cooktop,Whirlpool,Home Appliances,Induction Cooktop,7400,New,SYNTHETIC_SAMPLE
+P081,Samsung Sample Model 081 5G 256GB,Samsung,Smartphones,5G 256GB,79300,New,SYNTHETIC_SAMPLE
+P082,ASUS Sample Model 082 i5 16GB RAM 512GB SSD,ASUS,Laptops,i5 16GB RAM 512GB SSD,104700,New,SYNTHETIC_SAMPLE
+P083,Sennheiser Sample Model 083 Wireless ANC Headphones,Sennheiser,Audio Devices,Wireless ANC Headphones,8900,New,SYNTHETIC_SAMPLE
+P084,Amazfit Sample Model 084 Fitness Watch,Amazfit,Smart Wearables,Fitness Watch,3900,New,SYNTHETIC_SAMPLE
+P085,Prestige Sample Model 085 Air Fryer 5L,Prestige,Home Appliances,Air Fryer 5L,15700,New,SYNTHETIC_SAMPLE
+P086,Apple Sample Model 086 Pro 256GB,Apple,Smartphones,Pro 256GB,37300,New,SYNTHETIC_SAMPLE
+P087,Apple Sample Model 087 Ryzen 5 16GB RAM 512GB SSD,Apple,Laptops,Ryzen 5 16GB RAM 512GB SSD,117500,New,SYNTHETIC_SAMPLE
+P088,Bose Sample Model 088 Bluetooth Earbuds,Bose,Audio Devices,Bluetooth Earbuds,16300,New,SYNTHETIC_SAMPLE
+P089,Fitbit Sample Model 089 Smart Watch GPS,Fitbit,Smart Wearables,Smart Watch GPS,35600,New,SYNTHETIC_SAMPLE
+P090,Havells Sample Model 090 Mixer Grinder 750W,Havells,Home Appliances,Mixer Grinder 750W,22500,New,SYNTHETIC_SAMPLE
+P091,OnePlus Sample Model 091 Plus 128GB,OnePlus,Smartphones,Plus 128GB,21300,New,SYNTHETIC_SAMPLE
+P092,HP Sample Model 092 i7 16GB RAM 1TB SSD,HP,Laptops,i7 16GB RAM 1TB SSD,115500,New,SYNTHETIC_SAMPLE
+P093,Sony Sample Model 093 Wireless Speaker,Sony,Audio Devices,Wireless Speaker,19200,New,SYNTHETIC_SAMPLE
+P094,Apple Sample Model 094 AMOLED Smart Band,Apple,Smart Wearables,AMOLED Smart Band,23100,New,SYNTHETIC_SAMPLE
+P095,Philips Sample Model 095 Smart Air Purifier,Philips,Home Appliances,Smart Air Purifier,35200,New,SYNTHETIC_SAMPLE
+P096,Xiaomi Sample Model 096 5G 8GB RAM,Xiaomi,Smartphones,5G 8GB RAM,50500,New,SYNTHETIC_SAMPLE
+P097,Dell Sample Model 097 i3 8GB RAM 512GB SSD,Dell,Laptops,i3 8GB RAM 512GB SSD,92700,New,SYNTHETIC_SAMPLE
+P098,JBL Sample Model 098 Over-Ear Headphones,JBL,Audio Devices,Over-Ear Headphones,11200,New,SYNTHETIC_SAMPLE
+P099,Samsung Sample Model 099 Bluetooth Smart Watch,Samsung,Smart Wearables,Bluetooth Smart Watch,2400,New,SYNTHETIC_SAMPLE
+P100,LG Sample Model 100 Induction Cooktop,LG,Home Appliances,Induction Cooktop,7000,New,SYNTHETIC_SAMPLE

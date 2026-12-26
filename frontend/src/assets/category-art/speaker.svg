@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" fill="none">
+  <defs>
+    <linearGradient id="background" x1="54" y1="24" x2="541" y2="279" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF7FA"/>
+      <stop offset="1" stop-color="#DCEBF2"/>
+    </linearGradient>
+    <linearGradient id="speaker" x1="242" y1="68" x2="364" y2="235" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#425B72"/>
+      <stop offset="1" stop-color="#1D3144"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="572" height="272" rx="26" fill="url(#background)"/>
+  <circle cx="128" cy="208" r="50" fill="#BBD8E1" fill-opacity=".55"/>
+  <circle cx="474" cy="78" r="37" fill="#fff" fill-opacity=".7"/>
+  <ellipse cx="301" cy="251" rx="108" ry="12" fill="#A4BFC9" fill-opacity=".4"/>
+  <rect x="220" y="68" width="160" height="174" rx="61" fill="url(#speaker)"/>
+  <rect x="232" y="82" width="136" height="146" rx="52" fill="#344B61"/>
+  <path d="M245 100v110m14-116v122m14-126v130m14-133v135m14-136v137m14-135v134m14-130v126m14-119v112m14-99v86" stroke="#8195A7" stroke-opacity=".62" stroke-width="3"/>
+  <circle cx="300" cy="68" r="6" fill="#A8C6D4"/>
+  <path d="M402 130c13 10 13 30 0 40m15-54c23 18 23 50 0 68" stroke="#638A9D" stroke-width="5" stroke-linecap="round"/>
+</svg>
