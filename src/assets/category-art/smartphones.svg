@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="62" y1="22" x2="526" y2="285" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF4FF"/>
+      <stop offset="1" stop-color="#DCE8FF"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="212" y1="88" x2="316" y2="237" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78A8FF"/>
+      <stop offset="1" stop-color="#365FE3"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="572" height="272" rx="26" fill="url(#bg)"/>
+  <circle cx="451" cy="79" r="34" fill="#fff" fill-opacity=".52"/>
+  <circle cx="150" cy="222" r="48" fill="#AFC6FF" fill-opacity=".38"/>
+  <ellipse cx="306" cy="257" rx="110" ry="12" fill="#9EB5E8" fill-opacity=".34"/>
+  <g transform="rotate(-8 262 162)">
+    <rect x="184" y="50" width="137" height="211" rx="24" fill="#263653"/>
+    <rect x="192" y="59" width="121" height="193" rx="18" fill="#111C33"/>
+    <rect x="198" y="69" width="109" height="174" rx="14" fill="url(#screen)"/>
+    <path d="M198 178c28-41 47-46 70-22 17 18 27 18 39 5v82H198v-65Z" fill="#BDEAFF" fill-opacity=".66"/>
+    <path d="M198 200c34-20 62-14 109 10v33H198v-43Z" fill="#E5F4FF" fill-opacity=".8"/>
+    <rect x="235" y="63" width="38" height="5" rx="2.5" fill="#263653"/>
+    <circle cx="253" cy="250" r="3" fill="#53627D"/>
+  </g>
+  <g transform="rotate(10 364 165)">
+    <rect x="344" y="91" width="80" height="147" rx="16" fill="#fff" fill-opacity=".84"/>
+    <rect x="351" y="99" width="66" height="132" rx="12" fill="#536D9F"/>
+    <circle cx="366" cy="116" r="7" fill="#1C2943"/>
+    <circle cx="366" cy="116" r="3.5" fill="#89B5FF"/>
+    <circle cx="389" cy="116" r="5" fill="#263754"/>
+  </g>
+</svg>
